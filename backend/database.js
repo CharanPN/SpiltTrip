@@ -1,9 +1,5 @@
 require('dotenv').config();
 const mysql = require('mysql2/promise');
-const fs = require('fs');
-const path = require('path');
-
-const isProduction = process.env.NODE_ENV === 'production';
 
 const pool = mysql.createPool({
   host:     process.env.DB_HOST,
@@ -13,7 +9,7 @@ const pool = mysql.createPool({
   database: process.env.DB_NAME,
   waitForConnections: true,
   connectionLimit: 10,
-  ssl: isProduction ? { rejectUnauthorized: false } : undefined,
+  ssl: { rejectUnauthorized: false },   // Aiven requires SSL in all environments
 });
 
 async function initDB() {
