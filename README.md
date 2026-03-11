@@ -144,14 +144,14 @@ The app uses a **greedy debt minimisation** algorithm:
 
 ## Features
 
-- 🔐 Secure auth (JWT + bcrypt hashed passwords)
-- ✈ Create trips with auto-generated 7-char join codes
-- 👥 Join trips — no invitation needed, just share the code
-- 🧾 Add expenses — choose exactly who's included
-- ⚖️ Live balance tracking per member
-- ✅ Optimised settlement plan (fewest transactions)
-- 🗑 Delete expenses (payer or admin)
-- 📋 Copy join code with one click
+-  Secure auth (JWT + bcrypt hashed passwords)
+-  Create trips with auto-generated 7-char join codes
+-  Join trips — no invitation needed, just share the code
+-  Add expenses — choose exactly who's included
+-  Live balance tracking per member
+-  Optimised settlement plan (fewest transactions)
+-  Delete expenses (payer or admin)
+-  Copy join code with one click
 
 ---
 
