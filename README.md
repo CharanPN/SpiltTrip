@@ -1,4 +1,4 @@
-# ✈ SplitTrip — Group Travel Expense Tracker
+#  SplitTrip — Group Travel Expense Tracker
 
 Split trip expenses fairly among friends. Record who paid, select who's included, and get an auto-calculated settlement plan.
 
@@ -9,7 +9,7 @@ Split trip expenses fairly among friends. Record who paid, select who's included
 | Layer    | Tech                          |
 |----------|-------------------------------|
 | Backend  | Node.js + Express             |
-| Database | SQLite (via `better-sqlite3`) |
+| Database | MySQL |
 | Auth     | JWT + bcrypt                  |
 | Frontend | React 18 + Vite               |
 | Router   | React Router v6               |
